@@ -396,10 +396,10 @@ body.drawer-open{overflow:hidden;}
 #main #anzu_footer .spf_word{font-size:14px;}
 /* 固定バーが本文末尾に被らないよう下余白を確保し、ページトップボタンをバーの上へ逃がす
    （≤560 は style-sp.css 側で調整） */
-body:has(.parent2190){padding-bottom:80px;}
+body:has(.parent2190), body:has(.parent101788){padding-bottom:80px;}
 /* 固定バー #anzu_footer（高さ約64px）の上に予約ボタン→ページトップの順で積む */
-body:has(.parent2190) #wv_headbtn{ display: none; }
-body:has(.parent2190) #pagetop-fab{bottom:84px;}
+body:has(.parent2190) #wv_headbtn, body:has(.parent101788) #wv_headbtn{ display: none; }
+body:has(.parent2190) #pagetop-fab, body:has(.parent101788) #pagetop-fab{bottom:84px;}
 
 /* ============ 院長ブログ（一覧 / 記事） ============ */
 /* 一覧 */
@@ -546,15 +546,15 @@ body.drawer-open #sidr{transform:translateX(0);}
 #main .visit-card .big-button{width:100%; min-width:0; margin:0; padding:13px 16px; font-size:14px;}
 
 /* ===== 提携鍼灸院ページ用コンポーネント ===== */
-/* このページ（本番 page ID 2190 → .parent2190）は鍼灸院単独のランディング用途のため、
+/* このページ（本番 page ID 2190 → .parent2190、美容鍼ページ → .parent101788）は鍼灸院単独のランディング用途のため、
    クリニック側の導線（サイドバー・検索ボックス・フッター）を全幅で非表示にし、本文1カラムにする。
    スマホ（≤560）側の固定フッター #sp_footer / ハンバーガー #mobile の非表示は style-sp.css を参照。 */
 /* 1カラム化で本文が広がりすぎるため、読みやすい幅（900px）に制限する */
-.parent2190 #contents{grid-template-columns:minmax(0,1fr); max-width:900px;}
-.parent2190 #sideMenu{display:none;}
-.parent2190 #searchform{display:none;}
-.parent2190 #footer{display:none;}
-.parent2190 #gNav{ position: static; }
+.parent2190 #contents, .parent101788 #contents{grid-template-columns:minmax(0,1fr); max-width:900px;}
+.parent2190 #sideMenu, .parent101788 #sideMenu{display:none;}
+.parent2190 #searchform, .parent101788 #searchform{display:none;}
+.parent2190 #footer, .parent101788 #footer{display:none;}
+.parent2190 #gNav, .parent101788 #gNav{ position: static; }
 
 /* 本文中の写真：角丸＋影で統一 */
 #main .content-photo{max-width:100%; border-radius:12px; box-shadow:var(--shadow-sm); display:block;}
