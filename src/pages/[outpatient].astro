@@ -1,0 +1,17 @@
+---
+// 外来ページ（src/pages/_outpatient/*.astro）をルート直下のURLで出力する。
+// `_` 始まりのフォルダは Astro のルーティング対象外なので、ファイルは
+// _outpatient/ にまとめつつ、URL は本番と同じ /allergy-outpatient-clinic 等を保つ。
+// 外来ページを追加するときは _outpatient/ に置くだけでよい。
+export function getStaticPaths() {
+  const pages = import.meta.glob("./_outpatient/*.astro", { eager: true });
+  return Object.entries(pages).map(([file, mod]) => ({
+    params: { outpatient: file.split("/").pop().replace(/\.astro$/, "") },
+    props: { Page: mod.default },
+  }));
+}
+
+const { Page } = Astro.props;
+---
+
+<Page />

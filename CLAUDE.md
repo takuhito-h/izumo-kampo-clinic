@@ -27,6 +27,7 @@ HTML構造は本番テーマの出力をそのまま使い、**CSSのみ刷新**
 ## ディレクトリ構成
 
 - `src/pages/*.astro` — 各ページ。`PageLayout` に `title` / `wrapperClass` / `active` を渡し、固有の `#main`（とTOPは `slot="hero"` の `#images`）を**素のHTMLマークアップ**で記述。ブログは `src/pages/blog/`（`/blog.html`, `/blog/01.html` …）。
+- `src/pages/_outpatient/*.astro` — 各種専門外来ページ。`_` 始まりのためルーティング対象外で、`src/pages/[outpatient].astro`（動的ルート）がルート直下のURL（`/allergy-outpatient-clinic` 等、本番と同じ）で出力する。外来ページの追加は `_outpatient/` に置くだけでよい（外来一覧リンクは `SpecialtyList.astro`）。
 - `src/layouts/PageLayout.astro` — 共通レイアウト。BaseLayout＋共通チャンク（ヘッダー/ナビ/サイド/フッター/ドロワー）を組み立てる。
 - `src/layouts/BaseLayout.astro` — `<head>`。全CSSを**ローカルパス**で読み込み。
 - `src/components/` — 共通チャンク（`SiteHeader` `GlobalNav` `SideMenu` `SiteFooter` `Drawer` `MobileFooter` `MobileMenuButton` `ReserveBand`）。ナビ項目は `navItems.js`。`GlobalNav`/`Drawer` は `active`（現在ページのナビhref）で current 表示。
