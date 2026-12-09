@@ -1,0 +1,398 @@
+---
+import PageLayout from "../../layouts/PageLayout.astro";
+import SymptomList from "../../components/SymptomList.astro";
+
+const title = "【保険診療・オンライン診療対応】むくみ・浮腫の漢方治療";
+const description = "朝の顔やまぶたのむくみ、夕方の足のむくみ、生理前のむくみ、五苓散を飲んでも改善しないむくみ。水分バランス（水滞）・血液の巡り・胃腸の働きから、舌診と問診で体全体の状態を診て漢方薬を選びます。保険診療・初診からオンライン診療に対応。";
+---
+
+<PageLayout title={title} description={description} wrapperClass="page_weverysub parent1691 my1691 cat pcat">
+  <Fragment slot="head">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "MedicalWebPage",
+            "@id": "https://izumo-kampo.clinic/symptoms/edema",
+            "url": "https://izumo-kampo.clinic/symptoms/edema",
+            "name": "【保険診療・オンライン診療対応】むくみ・浮腫の漢方治療",
+            "description": "朝の顔やまぶたのむくみ、夕方の足のむくみ、生理前のむくみ、五苓散を飲んでも改善しないむくみ。水分バランス（水滞）・血液の巡り・胃腸の働きから、舌診と問診で体全体の状態を診て漢方薬を選びます。保険診療・初診からオンライン診療に対応。",
+            "inLanguage": "ja",
+            "isPartOf": {
+              "@id": "https://izumo-kampo.clinic/#website"
+            },
+            "author": {
+              "@id": "https://izumo-kampo.clinic/doctor#miyamoto"
+            },
+            "audience": {
+              "@type": "MedicalAudience",
+              "audienceType": "Patient"
+            },
+            "about": {
+              "@id": "https://izumo-kampo.clinic/symptoms/edema#condition"
+            },
+            "breadcrumb": {
+              "@id": "https://izumo-kampo.clinic/symptoms/edema#breadcrumb"
+            }
+          },
+          {
+            "@type": "MedicalCondition",
+            "@id": "https://izumo-kampo.clinic/symptoms/edema#condition",
+            "name": "むくみ",
+            "alternateName": ["浮腫", "水滞"],
+            "signOrSymptom": [
+              { "@type": "MedicalSignOrSymptom", "name": "朝の顔やまぶたのむくみ" },
+              { "@type": "MedicalSignOrSymptom", "name": "夕方の足のむくみ" },
+              { "@type": "MedicalSignOrSymptom", "name": "指輪や靴がきつくなる" },
+              { "@type": "MedicalSignOrSymptom", "name": "一日の体重変動が大きい" },
+              { "@type": "MedicalSignOrSymptom", "name": "生理前のむくみ" },
+              { "@type": "MedicalSignOrSymptom", "name": "冷え・疲労感" }
+            ],
+            "possibleTreatment": [
+              { "@type": "MedicalTherapy", "name": "漢方治療" },
+              { "@type": "MedicalTherapy", "name": "運動・生活習慣指導" },
+              { "@type": "MedicalTherapy", "name": "鍼灸治療" }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://izumo-kampo.clinic/symptoms/edema#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "ホーム",
+                "item": "https://izumo-kampo.clinic/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "症状・疾患名から探す",
+                "item": "https://izumo-kampo.clinic/symptoms"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "むくみ・浮腫の漢方治療",
+                "item": "https://izumo-kampo.clinic/symptoms/edema"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://izumo-kampo.clinic/#website",
+            "url": "https://izumo-kampo.clinic/",
+            "name": "出雲漢方クリニック",
+            "inLanguage": "ja",
+            "publisher": {
+              "@id": "https://izumo-kampo.clinic/#organization"
+            }
+          },
+          {
+            "@type": ["MedicalClinic", "Organization"],
+            "@id": "https://izumo-kampo.clinic/#organization",
+            "name": "出雲漢方クリニック",
+            "url": "https://izumo-kampo.clinic/",
+            "logo": "https://izumo-kampo.clinic/wp-content/uploads/2022/04/S__63782986.png",
+            "image": "https://izumo-kampo.clinic/wp-content/uploads/2022/06/ba291ea5c7a4e73223d8e6936a806b74.jpg",
+            "description": "島根県出雲市の漢方クリニック。保険診療で、初診からオンライン診療に対応し、全国の患者さんを診療しています。",
+            "address": {
+              "@type": "PostalAddress",
+              "postalCode": "693-0001",
+              "streetAddress": "今市町736-11",
+              "addressLocality": "出雲市",
+              "addressRegion": "島根県",
+              "addressCountry": "JP"
+            },
+            "areaServed": {
+              "@type": "Country",
+              "name": "日本"
+            },
+            "knowsAbout": ["漢方治療", "漢方薬", "オンライン診療", "東洋医学", "漢方内科", "呼吸器内科", "呼吸器外科", "アレルギー科"],
+            "founder": {
+              "@id": "https://izumo-kampo.clinic/doctor#miyamoto"
+            },
+            "employee": {
+              "@id": "https://izumo-kampo.clinic/doctor#miyamoto"
+            },
+            "isAcceptingNewPatients": true,
+            "openingHoursSpecification": [
+              {
+                "@type": "OpeningHoursSpecification",
+                "name": "対面診療（午前）",
+                "dayOfWeek": ["https://schema.org/Tuesday", "https://schema.org/Wednesday", "https://schema.org/Thursday", "https://schema.org/Friday"],
+                "opens": "09:00",
+                "closes": "12:00"
+              },
+              {
+                "@type": "OpeningHoursSpecification",
+                "name": "対面診療（午後）",
+                "dayOfWeek": ["https://schema.org/Monday", "https://schema.org/Tuesday", "https://schema.org/Wednesday", "https://schema.org/Thursday"],
+                "opens": "14:00",
+                "closes": "17:00"
+              }
+            ],
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "contactType": "診療予約・相談",
+              "url": "https://izumo-kampo.clinic/reserve",
+              "availableLanguage": ["ja", "en"]
+            }
+          },
+          {
+            "@type": "Person",
+            "@id": "https://izumo-kampo.clinic/doctor#miyamoto",
+            "name": "宮本 信宏",
+            "alternateName": "みやもと のぶひろ",
+            "jobTitle": ["出雲漢方クリニック 院長", "島根大学医学部 漢方医学 臨床教授"],
+            "url": "https://izumo-kampo.clinic/doctor",
+            "image": "https://izumo-kampo.clinic/wp-content/uploads/2022/06/fffb166affaac3a2ac359a84542b712a.jpg",
+            "sameAs": ["https://twitter.com/wjHhI0T0zPl0TnO"],
+            "worksFor": {
+              "@id": "https://izumo-kampo.clinic/#organization"
+            },
+            "alumniOf": {
+              "@type": "CollegeOrUniversity",
+              "name": "高知医科大学"
+            },
+            "hasCredential": [
+              {
+                "@type": "EducationalOccupationalCredential",
+                "credentialCategory": "国家資格",
+                "name": "医師免許"
+              },
+              {
+                "@type": "EducationalOccupationalCredential",
+                "credentialCategory": "専門医",
+                "name": "日本外科学会 認定外科専門医"
+              },
+              {
+                "@type": "EducationalOccupationalCredential",
+                "credentialCategory": "認定医",
+                "name": "日本胸部外科学会 胸部外科認定医"
+              }
+            ],
+            "memberOf": [
+              {
+                "@type": "Organization",
+                "name": "日本東洋医学会"
+              },
+              {
+                "@type": "Organization",
+                "name": "日本外科学会"
+              },
+              {
+                "@type": "Organization",
+                "name": "日本胸部外科学会"
+              },
+              {
+                "@type": "Organization",
+                "name": "日本外科感染症学会"
+              },
+              {
+                "@type": "Organization",
+                "name": "日本肺癌学会"
+              },
+              {
+                "@type": "Organization",
+                "name": "日本がんサポーティブケア学会"
+              },
+              {
+                "@type": "Organization",
+                "name": "日本呼吸器学会"
+              },
+              {
+                "@type": "Organization",
+                "name": "日本呼吸器外科学会"
+              }
+            ],
+            "award": ["2016年 日本外科感染症学会 最優秀論文賞（炭山賞）", "2018年 日本東洋医学会 中四国支部総会 奨励賞", "2022年 日本東洋医学会 中四国支部総会 学会賞"],
+            "knowsAbout": ["漢方治療", "漢方医学", "東洋医学", "オンライン診療", "胸部外科", "呼吸器外科"]
+          },
+          {
+            "@type": "Service",
+            "@id": "https://izumo-kampo.clinic/online#service",
+            "name": "オンライン診療",
+            "url": "https://izumo-kampo.clinic/online",
+            "description": "予約制のオンライン診療です。8:30〜18:00の予約可能な枠で受診いただけます。通常の休診日や上記時間外でも診療できる場合があります。予約システムで空き枠をご確認ください。",
+            "provider": {
+              "@id": "https://izumo-kampo.clinic/#organization"
+            },
+            "areaServed": {
+              "@type": "Country",
+              "name": "日本"
+            },
+            "hoursAvailable": {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": ["https://schema.org/Monday", "https://schema.org/Tuesday", "https://schema.org/Wednesday", "https://schema.org/Thursday", "https://schema.org/Friday", "https://schema.org/Saturday", "https://schema.org/Sunday"],
+              "opens": "08:30",
+              "closes": "18:00"
+            },
+            "availableChannel": {
+              "@type": "ServiceChannel",
+              "serviceUrl": "https://izumo-kampo.clinic/online",
+              "availableLanguage": ["ja", "en"]
+            }
+          }
+        ]
+      }
+    </script>
+  </Fragment>
+  <div id="main">
+    <div id="breadcrumbs">
+      <a href="/">ホーム</a> &gt; <a href="/symptoms">症状・疾患名から探す</a> &gt; むくみ・浮腫
+    </div>
+
+    <article>
+      <section class="pageSec">
+        <h2>むくみ・浮腫の漢方治療</h2>
+        <div class="subpagecontents">
+          <!-- 導入 -->
+          <p>朝起きると顔がむくんでいる、夕方になると足がむくむ、五苓散を飲んでもなかなか改善しない。</p>
+          <p>
+            出雲漢方クリニックでは、むくみを単に水分が多いだけの問題と考えず、<strong>水分バランス、血液の巡り、胃腸の働き</strong>という視点から、体全体の状態を診て漢方治療を行っています。
+          </p>
+
+          <nav class="block_index" aria-label="目次">
+            <strong>目次</strong>
+            <ul>
+              <li><a href="#anchor-symptoms">このような症状でお悩みではありませんか？</a></li>
+              <li><a href="#anchor-water">むくみは、単に水分が多いだけではありません</a></li>
+              <li><a href="#anchor-kampo">むくみには五苓散？それだけではありません</a></li>
+              <li><a href="#anchor-dry">むくんでいるのに、皮膚が乾燥している？</a></li>
+              <li><a href="#anchor-tongue">舌診を活用した漢方治療</a></li>
+              <li><a href="#anchor-life">薬だけに頼らないむくみの治療</a></li>
+              <li><a href="#anchor-western">西洋医学と漢方医学の二つの視点から</a></li>
+              <li><a href="#anchor-reservation">診療予約について</a></li>
+            </ul>
+          </nav>
+
+          <!-- 症状チェック -->
+
+          <h3 id="anchor-symptoms">このような症状でお悩みではありませんか？</h3>
+          <ul class="check-list">
+            <li>朝起きると顔やまぶたがむくんでいる</li>
+            <li>夕方になると足がむくむ</li>
+            <li>指輪や靴がきつくなる</li>
+            <li>一日の体重変動が大きい</li>
+            <li>生理前になると体がむくむ</li>
+            <li>むくみとともに冷えや疲労感がある</li>
+            <li>雨の日や気圧の変化で体調が悪くなる</li>
+            <li>五苓散を飲んでも十分な効果を感じられない</li>
+          </ul>
+
+          <!-- 水分が多いだけではない -->
+
+          <h3 id="anchor-water">むくみは、単に水分が多いだけではありません</h3>
+          <p>
+            漢方医学では、体内の水分バランスの乱れを<strong>「水滞（すいたい）」</strong>と呼びます。
+          </p>
+          <p>しかし、むくみがあるからといって、すべての方に同じ漢方薬が合うわけではありません。</p>
+          <p>私は大学病院を中心に25年間、胸部外科医として心臓や肺の疾患に携わってきました。その経験から、むくみを診察する際には、水分だけでなく、血液循環や臓器の働きにも注目しています。</p>
+          <p>
+            漢方医学でも同様に、水分バランスの乱れだけではなく、<strong>血液の巡りや胃腸の働きを総合的に考えること</strong>が重要です。
+          </p>
+
+          <!-- 五苓散だけではない -->
+
+          <h3 id="anchor-kampo">むくみには五苓散？それだけではありません</h3>
+          <p>むくみに使用される代表的な漢方薬として五苓散があります。</p>
+          <p>薬局で五苓散を購入して飲んでみたものの、十分な効果を感じられなかったという方もいらっしゃいます。</p>
+          <p>当院では、</p>
+          <ul>
+            <li>五苓散（ごれいさん）</li>
+            <li>桂枝茯苓丸（けいしぶくりょうがん）</li>
+          </ul>
+          <p>を基本的な選択肢としながら、漢方医学的な見立てを行っています。</p>
+          <p>同じようにむくんでいても、便秘がある方と下痢をしやすい方では、漢方薬の選択が異なります。また、胃もたれや食欲不振がある場合には、胃腸の働きを整える漢方薬を組み合わせることもあります。</p>
+          <p>
+            水分バランスを整えるのか、血液の巡りに着目するのか、胃腸の働きを改善するのか。<strong>患者さんによって治療の方向性は異なります</strong>。
+          </p>
+
+          <!-- 乾燥 -->
+
+          <h3 id="anchor-dry">むくんでいるのに、皮膚が乾燥している？</h3>
+          <p>むくみのある患者さんの中には、皮膚や粘膜の乾燥を伴っている方もいらっしゃいます。</p>
+          <p>体の中に水分がたまっていることと、必要な場所に十分な潤いがあることは、必ずしも同じではありません。</p>
+          <p>
+            漢方医学では、体を養い、潤す働きが不足している状態を<strong>「血虚（けっきょ）」</strong>と呼びます。
+          </p>
+          <p>むくみだけに注目して治療するのではなく、潤いの不足にも配慮する必要があります。</p>
+
+          <!-- 舌診 -->
+
+          <h3 id="anchor-tongue">舌診を活用した漢方治療</h3>
+          <p>当院では、舌の状態を確認する「舌診」を重視しています。</p>
+          <ul>
+            <li>舌がむくんでいる</li>
+            <li>舌の側面に歯の跡がある</li>
+            <li>舌が紫色を帯びている</li>
+            <li>舌の表面が乾燥している</li>
+            <li>舌苔が厚くなっている</li>
+          </ul>
+          <p>こうした所見と、便通、食欲、冷え、睡眠、月経周期などを組み合わせて、漢方医学的な病態を考えていきます。</p>
+          <p>最初の見立てだけではなく、治療によって体の状態がどのように変化したかも重要です。その変化に合わせて、漢方薬の種類や組み合わせを調整します。</p>
+
+          <!-- 生活習慣 -->
+
+          <h3 id="anchor-life">薬だけに頼らないむくみの治療</h3>
+          <p>むくみの治療では、日常生活にも目を向ける必要があります。</p>
+          <p>長時間同じ姿勢で過ごすこと、運動不足、睡眠不足、食生活なども、むくみに関係することがあります。</p>
+          <p>当院では、漢方治療とともに、患者さんの病状に合わせた運動や生活習慣についても指導を行います。</p>
+          <p>必要に応じて鍼灸治療との併用も検討します。</p>
+
+          <!-- 西洋医学と漢方医学 -->
+
+          <h3 id="anchor-western">西洋医学と漢方医学の二つの視点から</h3>
+          <p>むくみの背景には、心臓、腎臓、肝臓、甲状腺などの病気が隠れている場合があります。また、薬の副作用によってむくみが生じることもあります。</p>
+          <p>
+            <strong>急激なむくみ、息苦しさ、片足だけの急な腫れなどがある場合には、速やかな対面診療が必要です。</strong>
+          </p>
+          <p>西洋医学的な検査や治療を大切にしながら、漢方医学の視点からも体全体の状態を考える。</p>
+          <p>これが当院の診療方針です。</p>
+
+          <!-- 診療予約 -->
+
+          <h3 id="anchor-reservation">診療予約について</h3>
+          <p>
+            出雲漢方クリニックでは、<strong>保険診療</strong>を中心とした漢方治療を行っており、<strong>初診から全国を対象としたオンライン診療</strong>に対応しています。
+          </p>
+          <p>これまで漢方薬を試しても効果を感じられなかった方や、長年むくみに悩んでいる方もご相談ください。</p>
+          <p>
+            遠くにお住まいで来院が難しい方や、お忙しい方は「<strong>オンライン漢方外来</strong>」を、デジタル機器を使うのが苦手な方やご近所にお住まいの方は「<strong>漢方内科外来</strong>」をご予約ください。
+          </p>
+          <p>診察料は薬代、送料など合わせまして、一回で<strong>おおよそ3,000〜5,000円</strong>になっています。</p>
+          <div class="visit-grid">
+            <div class="visit-card">
+              <h4>対面診療</h4>
+              <p>対面診療は完全予約制になっております。クリニックに出向いていただき、医師が直接診療する形の診療となっております。</p>
+              <p>近所の方で医師と直接お話ししたい方、いつも通りの慣れている診療をご希望の方は対面診療をご利用ください。</p>
+              <p class="visit-cta">
+                <a class="big-button" href="/reserve" rel="noopener noreferrer">対面診療の予約について知る</a>
+              </p>
+            </div>
+            <div class="visit-card">
+              <h4>オンライン診療</h4>
+              <p>出雲漢方クリニックのオンライン診療は、完全予約制で待ち時間は最大10分程度、いつものご自宅で受診いただけます。</p>
+              <p>
+                むくみでお困りの方、お忙しくて通院が難しい方は、当院の<strong>オンライン診療</strong>までご相談ください。
+              </p>
+              <p class="visit-cta">
+                <a class="big-button" href="/online" rel="noopener noreferrer">オンライン診療について詳しく知る</a>
+              </p>
+            </div>
+          </div>
+
+          <!-- 回遊導線 -->
+
+          <h3>出雲漢方クリニックで対応可能な疾患・症状</h3>
+          <SymptomList />
+          <p>そのほかのお悩みについては、症状・疾患名の一覧からお探しください。</p>
+          <p><a class="big-button" href="/symptoms">症状・疾患名から探す</a></p>
+        </div>
+      </section>
+    </article>
+    <!-- / #main -->
+  </div>
+</PageLayout>

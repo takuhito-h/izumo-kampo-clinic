@@ -628,8 +628,8 @@ body.drawer-open #sidr{transform:translateX(0);}
 
 /* ===== 美容鍼LP（partnership-shinkyu-biyou）用コンポーネント ===== */
 /* 強み：POINT番号付きの3カラムカード（≤980 で1カラム：style-sp.css） */
-#main .point-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin:20px 0 8px; align-items:stretch;}
-#main .point-card{background:var(--white); border:1px solid var(--line); border-top:3px solid var(--green); border-radius:12px; padding:18px 20px 16px;}
+#main .point-grid{display:grid; gap:14px; margin:20px 0 8px; align-items:stretch;}
+#main .point-card{background:var(--white); border:1px solid var(--line); border-radius:12px; padding:8px 20px 16px;}
 #main .point-card .point-num{display:inline-block; font-family:var(--serif); font-size:12px; font-weight:700; letter-spacing:.12em; color:var(--green);}
 #main .point-card h4{margin:2px 0 10px; padding:0 0 8px; font-family:var(--serif); font-size:16.5px; border-bottom:1px solid var(--line);}
 #main .point-card h4::before{display:none;}

@@ -1,9 +1,8 @@
 ---
 import PageLayout from "../../layouts/PageLayout.astro";
-import SpecialtyList from "../../components/SpecialtyList.astro";
 
-const title = "症状・病名から探す｜漢方治療のご案内";
-const description = "自律神経の乱れ、頭痛、めまい、不眠、胃もたれ・便秘・下痢、生理痛・PMS、更年期症状、花粉症、アトピー、肩こり・しびれなど、症状や病名から出雲漢方クリニックの漢方治療をお探しいただけます。保険診療・初診からオンライン診療に対応。";
+const title = "症状・疾患名から探す｜漢方治療のご案内";
+const description = "自律神経の乱れ（朝起きられない・疲れているのに眠れない・動悸）、ニキビ・大人ニキビ、むくみ・浮腫など、症状や疾患名から出雲漢方クリニックの漢方治療の解説をお探しいただけます。保険診療・初診からオンライン診療に対応。";
 ---
 
 <PageLayout title={title} description={description} wrapperClass="page_weverysub parent1691 my1691 cat pcat">
@@ -16,8 +15,8 @@ const description = "自律神経の乱れ、頭痛、めまい、不眠、胃�
             "@type": ["CollectionPage", "MedicalWebPage"],
             "@id": "https://izumo-kampo.clinic/symptoms",
             "url": "https://izumo-kampo.clinic/symptoms",
-            "name": "症状・病名から探す｜漢方治療のご案内",
-            "description": "自律神経の乱れ、頭痛、めまい、不眠、胃もたれ・便秘・下痢、生理痛・PMS、更年期症状、花粉症、アトピー、肩こり・しびれなど、症状や病名から出雲漢方クリニックの漢方治療をお探しいただけます。保険診療・初診からオンライン診療に対応。",
+            "name": "症状・疾患名から探す｜漢方治療のご案内",
+            "description": "自律神経の乱れ（朝起きられない・疲れているのに眠れない・動悸）、ニキビ・大人ニキビ、むくみ・浮腫など、症状や疾患名から出雲漢方クリニックの漢方治療の解説をお探しいただけます。保険診療・初診からオンライン診療に対応。",
             "inLanguage": "ja",
             "isPartOf": {
               "@id": "https://izumo-kampo.clinic/#website"
@@ -39,13 +38,25 @@ const description = "自律神経の乱れ、頭痛、めまい、不眠、胃�
           {
             "@type": "ItemList",
             "@id": "https://izumo-kampo.clinic/symptoms#list",
-            "name": "症状・病名の解説ページ",
+            "name": "症状・疾患名の解説ページ",
             "itemListElement": [
               {
                 "@type": "ListItem",
                 "position": 1,
                 "name": "自律神経の乱れと漢方治療",
                 "url": "https://izumo-kampo.clinic/symptoms/autonomic-imbalance"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "ニキビの漢方治療",
+                "url": "https://izumo-kampo.clinic/symptoms/acne"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "むくみ・浮腫の漢方治療",
+                "url": "https://izumo-kampo.clinic/symptoms/edema"
               }
             ]
           },
@@ -62,7 +73,7 @@ const description = "自律神経の乱れ、頭痛、めまい、不眠、胃�
               {
                 "@type": "ListItem",
                 "position": 2,
-                "name": "症状・病名から探す",
+                "name": "症状・疾患名から探す",
                 "item": "https://izumo-kampo.clinic/symptoms"
               }
             ]
@@ -229,116 +240,26 @@ const description = "自律神経の乱れ、頭痛、めまい、不眠、胃�
   </Fragment>
   <div id="main">
     <div id="breadcrumbs">
-      <a href="/">ホーム</a> &gt; 症状・病名から探す
+      <a href="/">ホーム</a> &gt; 症状・疾患名から探す
     </div>
 
     <article>
       <section class="pageSec">
-        <h2>症状・病名から探す</h2>
+        <h2>症状・疾患名から探す</h2>
         <div class="subpagecontents">
-          <p>出雲漢方クリニックで診療している主な症状・病名を、体の部位やお悩みごとにまとめました。</p>
-          <p>気になる症状を選ぶと、解説ページや関連する専門外来のページをご覧いただけます。ここにない症状でも、病院に行っても良くならない体の悩みはご相談ください。</p>
-
-          <nav class="block_index" aria-label="目次">
-            <strong>目次</strong>
-            <ul>
-              <li><a href="#anchor-featured">症状・病名の解説</a></li>
-              <li>
-                <a href="#anchor-list">症状・病名の一覧</a>
-                <ul>
-                  <li><a href="#anchor-autonomic">自律神経・全身の不調</a></li>
-                  <li><a href="#anchor-head">頭痛・めまい</a></li>
-                  <li><a href="#anchor-sleep">睡眠・こころ</a></li>
-                  <li><a href="#anchor-stomach">胃腸</a></li>
-                  <li><a href="#anchor-female">女性特有の不調</a></li>
-                  <li><a href="#anchor-allergy">アレルギー・皮膚</a></li>
-                  <li><a href="#anchor-pain">痛み・しびれ</a></li>
-                  <li><a href="#anchor-other">そのほかのお悩み</a></li>
-                </ul>
-              </li>
-              <li><a href="#anchor-reservation">診療予約について</a></li>
-            </ul>
-          </nav>
-
-          <!-- 解説ページ（症状LP） -->
-
-          <h3 id="anchor-featured">症状・病名の解説</h3>
-          <p>症状の背景や当院の治療の考え方を、院長が詳しく解説しています。</p>
-          <div class="point-grid">
-            <div class="point-card">
-              <span class="point-num">自律神経</span>
-              <h4><a href="/symptoms/autonomic-imbalance">自律神経の乱れと漢方治療</a></h4>
-              <p>朝起きられない、疲れているのに眠れない、動悸や息苦しさ、喉や胸のつかえなど。活動する力と回復する力の両面から考えます。</p>
-            </div>
-          </div>
+          <p>出雲漢方クリニックで診療している主な症状・疾患名をまとめました。</p>
+          <p>気になる症状を選ぶと、解説ページをご覧いただけます。</p>
 
           <!-- 一覧 -->
-
-          <h3 id="anchor-list">症状・病名の一覧</h3>
-
-          <h4 id="anchor-autonomic">自律神経・全身の不調</h4>
+          <h3>自律神経・全身の不調</h3>
           <ul class="specialty-list">
             <li><a href="/symptoms/autonomic-imbalance">自律神経の乱れ・自律神経失調症</a></li>
-            <li><a href="/symptoms/autonomic-imbalance">疲れているのに眠れない・疲れが取れない</a></li>
-            <li><a href="/symptoms/autonomic-imbalance">動悸・息苦しさ・喉や胸のつかえ</a></li>
-            <li><a href="/school-refusal-adolescent-outpatient-clinic">朝起きられない・起立性調節障害</a></li>
-            <li><a href="/weather-related-illness-outpatient-clinic">気象病（天候・気圧による不調）</a></li>
+            <li><a href="/symptoms/edema">むくみ・浮腫</a></li>
           </ul>
 
-          <h4 id="anchor-head">頭痛・めまい</h4>
+          <h3>皮膚</h3>
           <ul class="specialty-list">
-            <li><a href="/headache-outpatient-clinic">片頭痛・緊張型頭痛</a></li>
-            <li><a href="/headache-outpatient-clinic">頭痛薬を飲んでも繰り返す頭痛</a></li>
-            <li><a href="/dizziness-outpatient-clinic">めまい（フワフワ・グルグル）</a></li>
-            <li><a href="/dizziness-outpatient-clinic">立ちくらみ・ふらつき</a></li>
-          </ul>
-
-          <h4 id="anchor-sleep">睡眠・こころ</h4>
-          <ul class="specialty-list">
-            <li><a href="/sleep-outpatient-clinic">不眠（寝つけない・夜中に目が覚める）</a></li>
-            <li><a href="/sleep-outpatient-clinic">日中の眠気</a></li>
-            <li><a href="/school-refusal-adolescent-outpatient-clinic">不登校・思春期の体調不良</a></li>
-          </ul>
-
-          <h4 id="anchor-stomach">胃腸</h4>
-          <ul class="specialty-list">
-            <li><a href="/gastrointestinal-outpatient-clinic">過敏性腸症候群（IBS）</a></li>
-            <li><a href="/gastrointestinal-outpatient-clinic">機能性ディスペプシア・胃もたれ</a></li>
-            <li><a href="/gastrointestinal-outpatient-clinic">便秘・下痢</a></li>
-            <li><a href="/gastrointestinal-outpatient-clinic">食欲低下・吐き気・お腹の張り</a></li>
-          </ul>
-
-          <h4 id="anchor-female">女性特有の不調</h4>
-          <ul class="specialty-list">
-            <li><a href="/female-outpatient-clinic">PMS（月経前症候群）</a></li>
-            <li><a href="/female-outpatient-clinic">月経痛・月経不順</a></li>
-            <li><a href="/female-outpatient-clinic">冷え症・むくみ</a></li>
-            <li><a href="/female-outpatient-clinic">妊活中の体調管理</a></li>
-            <li><a href="/menopause-outpatient-clinic">更年期症状（ほてり・発汗・イライラ）</a></li>
-          </ul>
-
-          <h4 id="anchor-allergy">アレルギー・皮膚</h4>
-          <ul class="specialty-list">
-            <li><a href="/allergy-outpatient-clinic">花粉症・アレルギー性鼻炎</a></li>
-            <li><a href="/allergy-outpatient-clinic">喘息・咳喘息・長引く咳</a></li>
-            <li><a href="/skin-problem-outpatient-clinic">アトピー性皮膚炎・湿疹</a></li>
-            <li><a href="/skin-problem-outpatient-clinic">ニキビ・酒さ（赤ら顔）</a></li>
-            <li><a href="/skin-problem-outpatient-clinic">蕁麻疹・かゆみ</a></li>
-          </ul>
-
-          <h4 id="anchor-pain">痛み・しびれ</h4>
-          <ul class="specialty-list">
-            <li><a href="/pain-and-numbness-outpatient-clinic">肩こり・首こり・腰痛</a></li>
-            <li><a href="/pain-and-numbness-outpatient-clinic">神経痛・帯状疱疹後神経痛</a></li>
-            <li><a href="/pain-and-numbness-outpatient-clinic">手足のしびれ</a></li>
-            <li><a href="/pain-and-numbness-outpatient-clinic">線維筋痛症・慢性的な痛み</a></li>
-          </ul>
-
-          <h4 id="anchor-other">そのほかのお悩み</h4>
-          <ul class="specialty-list">
-            <li><a href="/kampo_diet">肥満・高血圧</a></li>
-            <li><a href="/outpatient-cancer-clinic">がん治療中・治療後の体調管理</a></li>
-            <li><a href="/pediatric-outpatient-clinic">子どもの風邪をひきやすい・虚弱体質</a></li>
+            <li><a href="/symptoms/acne">ニキビ・大人ニキビ・肌荒れ</a></li>
           </ul>
         </div>
       </section>

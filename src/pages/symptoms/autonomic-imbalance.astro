@@ -1,6 +1,6 @@
 ---
 import PageLayout from "../../layouts/PageLayout.astro";
-import SpecialtyList from "../../components/SpecialtyList.astro";
+import SymptomList from "../../components/SymptomList.astro";
 
 const title = "【保険診療・オンライン診療対応】自律神経の乱れと漢方治療";
 const description = "朝起きられない、疲れているのに眠れない、動悸や息苦しさ、喉や胸のつかえ、頭痛・めまい、検査で異常がないのに続く不調。自律神経の乱れを、胸部外科医として25年の経験を持つ院長が、漢方薬・呼吸法・運動・睡眠・鍼灸を組み合わせて診療します。保険診療・初診からオンライン診療に対応。";
@@ -78,7 +78,7 @@ const description = "朝起きられない、疲れているのに眠れない�
               {
                 "@type": "ListItem",
                 "position": 2,
-                "name": "症状・病名から探す",
+                "name": "症状・疾患名から探す",
                 "item": "https://izumo-kampo.clinic/symptoms"
               },
               {
@@ -251,7 +251,7 @@ const description = "朝起きられない、疲れているのに眠れない�
   </Fragment>
   <div id="main">
     <div id="breadcrumbs">
-      <a href="/">ホーム</a> &gt; <a href="/symptoms">症状・病名から探す</a> &gt; 自律神経の乱れ
+      <a href="/">ホーム</a> &gt; <a href="/symptoms">症状・疾患名から探す</a> &gt; 自律神経の乱れ
     </div>
 
     <article>
@@ -320,7 +320,7 @@ const description = "朝起きられない、疲れているのに眠れない�
 
           <h3 id="anchor-sleep">睡眠・ホルモン・代謝の関係</h3>
           <p>睡眠は単に体を休ませる時間ではありません。</p>
-          <ul class="dash-list">
+          <ul>
             <li>成長ホルモンの分泌</li>
             <li>食欲に関わるホルモン</li>
             <li>糖代謝</li>
@@ -398,7 +398,7 @@ const description = "朝起きられない、疲れているのに眠れない�
 
           <h3 id="anchor-ages">思春期から更年期、高齢期まで</h3>
           <p>自律神経に関連する症状は、幅広い年代に見られます。</p>
-          <ul class="dash-list">
+          <ul>
             <li>思春期の朝起きられない症状や起立性調節障害</li>
             <li>学校生活への影響</li>
             <li>働き盛りの世代の疲労や不眠</li>
@@ -427,6 +427,7 @@ const description = "朝起きられない、疲れているのに眠れない�
           <p>
             疲れているのに眠れない、休んでいるのに疲れが取れないという方には、活動する力だけではなく、<strong>回復する力</strong>についても考える必要があります。
           </p>
+          <p>自律神経の乱れにお悩みの方は、お気軽にご相談ください。</p>
 
           <!-- 診療予約 -->
 
@@ -436,7 +437,7 @@ const description = "朝起きられない、疲れているのに眠れない�
           </p>
           <p>これまで漢方薬を試しても十分な効果を感じられなかった方もご相談ください。</p>
           <p>
-            遠くにお住まいで来院が難しい方や、お忙しい方は「<strong>オンライン漢方外来</strong>」を、デジタル機器を使うのが苦手な方やご近所にお住まいの方は「<strong>漢方内科外来</strong>」からご予約ください。診察料は薬代、送料など合わせまして、一回で<strong>おおよそ3,000〜5,000円</strong>になっています。
+            遠くにお住まいで来院が難しい方や、お忙しい方は「<strong>オンライン漢方外来</strong>」を、デジタル機器を使うのが苦手な方やご近所にお住まいの方は「<strong>漢方内科外来</strong>」をご予約ください。診察料は薬代、送料など合わせまして、一回で<strong>おおよそ3,000〜5,000円</strong>になっています。
           </p>
           <div class="visit-grid">
             <div class="visit-card">
@@ -453,10 +454,6 @@ const description = "朝起きられない、疲れているのに眠れない�
               <p>
                 自律神経の乱れでお困りの方、お忙しくて通院が難しい方は、当院の<strong>オンライン診療</strong>までご相談ください。
               </p>
-              <p>
-                夜間、土日の相談も受け付けていますので、ご希望の方は
-                <a href="https://lin.ee/aYfwiH0" target="_blank" rel="noopener noreferrer">LINE公式アカウント</a>までご相談ください。
-              </p>
               <p class="visit-cta">
                 <a class="big-button" href="/online" rel="noopener noreferrer">オンライン診療について詳しく知る</a>
               </p>
@@ -465,9 +462,10 @@ const description = "朝起きられない、疲れているのに眠れない�
 
           <!-- 回遊導線 -->
 
-          <h3>ほかの症状・病名から探す</h3>
-          <p>そのほかのお悩みについては、症状・病名の一覧からお探しください。</p>
-          <p><a class="big-button" href="/symptoms">症状・病名から探す</a></p>
+          <h3>出雲漢方クリニックで対応可能な疾患・症状</h3>
+          <SymptomList />
+          <p>そのほかのお悩みについては、症状・疾患名の一覧からお探しください。</p>
+          <p><a class="big-button" href="/symptoms">症状・疾患名から探す</a></p>
         </div>
       </section>
     </article>

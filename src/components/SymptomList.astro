@@ -1,0 +1,19 @@
+---
+// 症状別ページ（src/pages/symptoms/*）のリンク一覧（症状別ページ共通）
+// 症状別ページを追加したら、ここにも1行追加する。
+const items = [
+  { href: "/symptoms/autonomic-imbalance", label: "自律神経の乱れ" },
+  { href: "/symptoms/acne", label: "ニキビ" },
+  { href: "/symptoms/edema", label: "むくみ・浮腫" },
+];
+---
+
+<ul class="specialty-list">
+  {
+    items.map((item) => (
+      <li>
+        <a href={item.href}>{item.label}</a>
+      </li>
+    ))
+  }
+</ul>
