@@ -2,7 +2,7 @@
 import PageLayout from "../../layouts/PageLayout.astro";
 
 const title = "症状・疾患名から探す｜漢方治療のご案内";
-const description = "自律神経の乱れ（朝起きられない・疲れているのに眠れない・動悸）、ニキビ・大人ニキビ、むくみ・浮腫、耳鳴り・耳のつかえなど、症状や疾患名から出雲漢方クリニックの漢方治療の解説をお探しいただけます。保険診療・初診からオンライン診療に対応。";
+const description = "自律神経の乱れ、イライラ・ストレス、むくみ、PMS、更年期障害、ニキビ、耳鳴り、副鼻腔炎・後鼻漏、便秘、頻尿など、症状や疾患名から出雲漢方クリニックの漢方治療の解説をお探しいただけます。保険診療・初診からオンライン診療に対応。";
 ---
 
 <PageLayout title={title} description={description} wrapperClass="page_weverysub parent1691 my1691 cat pcat">
@@ -16,7 +16,7 @@ const description = "自律神経の乱れ（朝起きられない・疲れて�
             "@id": "https://izumo-kampo.clinic/symptoms",
             "url": "https://izumo-kampo.clinic/symptoms",
             "name": "症状・疾患名から探す｜漢方治療のご案内",
-            "description": "自律神経の乱れ（朝起きられない・疲れているのに眠れない・動悸）、ニキビ・大人ニキビ、むくみ・浮腫、耳鳴り・耳のつかえなど、症状や疾患名から出雲漢方クリニックの漢方治療の解説をお探しいただけます。保険診療・初診からオンライン診療に対応。",
+            "description": "自律神経の乱れ、イライラ・ストレス、むくみ、PMS、更年期障害、ニキビ、耳鳴り、副鼻腔炎・後鼻漏、便秘、頻尿など、症状や疾患名から出雲漢方クリニックの漢方治療の解説をお探しいただけます。保険診療・初診からオンライン診療に対応。",
             "inLanguage": "ja",
             "isPartOf": {
               "@id": "https://izumo-kampo.clinic/#website"
@@ -61,8 +61,44 @@ const description = "自律神経の乱れ（朝起きられない・疲れて�
               {
                 "@type": "ListItem",
                 "position": 4,
-                "name": "耳鳴り・耳のつかえの漢方治療",
+                "name": "耳鳴りの漢方治療",
                 "url": "https://izumo-kampo.clinic/symptoms/tinnitus"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "副鼻腔炎・後鼻漏の漢方治療",
+                "url": "https://izumo-kampo.clinic/symptoms/sinusitis"
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "ホットフラッシュ・更年期障害の漢方治療",
+                "url": "https://izumo-kampo.clinic/symptoms/menopause"
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "name": "便秘・お腹の張りの漢方治療",
+                "url": "https://izumo-kampo.clinic/symptoms/constipation"
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "name": "頻尿・夜間頻尿の漢方治療",
+                "url": "https://izumo-kampo.clinic/symptoms/frequent-urination"
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "name": "PMS・月経前症候群の漢方治療",
+                "url": "https://izumo-kampo.clinic/symptoms/pms"
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "name": "イライラ・ストレスの漢方治療",
+                "url": "https://izumo-kampo.clinic/symptoms/irritability"
               }
             ]
           },
@@ -261,6 +297,13 @@ const description = "自律神経の乱れ（朝起きられない・疲れて�
           <ul class="specialty-list">
             <li><a href="/symptoms/autonomic-imbalance">自律神経の乱れ・自律神経失調症</a></li>
             <li><a href="/symptoms/edema">むくみ・浮腫</a></li>
+            <li><a href="/symptoms/irritability">イライラ・ストレス</a></li>
+          </ul>
+
+          <h3>女性特有の不調</h3>
+          <ul class="specialty-list">
+            <li><a href="/symptoms/pms">PMS・月経前症候群</a></li>
+            <li><a href="/symptoms/menopause">ホットフラッシュ・更年期障害</a></li>
           </ul>
 
           <h3>皮膚</h3>
@@ -268,9 +311,20 @@ const description = "自律神経の乱れ（朝起きられない・疲れて�
             <li><a href="/symptoms/acne">ニキビ・大人ニキビ・肌荒れ</a></li>
           </ul>
 
-          <h3>耳</h3>
+          <h3>耳・鼻・喉</h3>
           <ul class="specialty-list">
             <li><a href="/symptoms/tinnitus">耳鳴り・耳のつかえ</a></li>
+            <li><a href="/symptoms/sinusitis">副鼻腔炎・後鼻漏</a></li>
+          </ul>
+
+          <h3>胃腸</h3>
+          <ul class="specialty-list">
+            <li><a href="/symptoms/constipation">便秘・お腹の張り</a></li>
+          </ul>
+
+          <h3>泌尿器</h3>
+          <ul class="specialty-list">
+            <li><a href="/symptoms/frequent-urination">頻尿・夜間頻尿</a></li>
           </ul>
         </div>
       </section>
