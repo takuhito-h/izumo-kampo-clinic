@@ -1,0 +1,409 @@
+---
+import PageLayout from "../../layouts/PageLayout.astro";
+import SymptomList from "../../components/SymptomList.astro";
+
+const title = "【保険診療・オンライン診療対応】アトピー性皮膚炎の漢方治療";
+const description = "皮膚科で治療を受けていても症状を繰り返す、夜間のかゆみで眠れない、漢方薬を試しても十分な改善がなかった。皮膚だけでなく、胃腸（脾胃）・免疫・自律神経・睡眠という視点から身体全体を診て、標準治療と組み合わせて漢方薬を選びます。保険診療・初診からオンライン診療に対応。";
+---
+
+<PageLayout title={title} description={description} wrapperClass="page_weverysub parent1691 my1691 cat pcat">
+  <Fragment slot="head">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "MedicalWebPage",
+            "@id": "https://izumo-kampo.clinic/symptoms/atopic-dermatitis",
+            "url": "https://izumo-kampo.clinic/symptoms/atopic-dermatitis",
+            "name": "【保険診療・オンライン診療対応】アトピー性皮膚炎の漢方治療",
+            "description": "皮膚科で治療を受けていても症状を繰り返す、夜間のかゆみで眠れない、漢方薬を試しても十分な改善がなかった。皮膚だけでなく、胃腸（脾胃）・免疫・自律神経・睡眠という視点から身体全体を診て、標準治療と組み合わせて漢方薬を選びます。保険診療・初診からオンライン診療に対応。",
+            "inLanguage": "ja",
+            "isPartOf": {
+              "@id": "https://izumo-kampo.clinic/#website"
+            },
+            "author": {
+              "@id": "https://izumo-kampo.clinic/doctor#miyamoto"
+            },
+            "audience": {
+              "@type": "MedicalAudience",
+              "audienceType": "Patient"
+            },
+            "about": {
+              "@id": "https://izumo-kampo.clinic/symptoms/atopic-dermatitis#condition"
+            },
+            "breadcrumb": {
+              "@id": "https://izumo-kampo.clinic/symptoms/atopic-dermatitis#breadcrumb"
+            }
+          },
+          {
+            "@type": "MedicalCondition",
+            "@id": "https://izumo-kampo.clinic/symptoms/atopic-dermatitis#condition",
+            "name": "アトピー性皮膚炎",
+            "alternateName": ["アトピー性皮膚炎", "アトピー"],
+            "signOrSymptom": [
+              {
+                "@type": "MedicalSignOrSymptom",
+                "name": "皮膚科で治療を受けていても症状を繰り返す"
+              },
+              {
+                "@type": "MedicalSignOrSymptom",
+                "name": "夜間のかゆみで十分に眠れない"
+              },
+              {
+                "@type": "MedicalSignOrSymptom",
+                "name": "疲労やストレスで症状が悪化する"
+              },
+              {
+                "@type": "MedicalSignOrSymptom",
+                "name": "食欲不振や胃もたれがある"
+              },
+              {
+                "@type": "MedicalSignOrSymptom",
+                "name": "便秘や下痢を繰り返す"
+              },
+              {
+                "@type": "MedicalSignOrSymptom",
+                "name": "漢方薬を試したが十分な改善が得られなかった"
+              }
+            ],
+            "possibleTreatment": [
+              {
+                "@type": "MedicalTherapy",
+                "name": "漢方治療"
+              },
+              {
+                "@type": "MedicalTherapy",
+                "name": "保湿剤・ステロイド外用薬などの皮膚科標準治療"
+              },
+              {
+                "@type": "MedicalTherapy",
+                "name": "睡眠・食事・運動の生活習慣指導"
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://izumo-kampo.clinic/symptoms/atopic-dermatitis#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "ホーム",
+                "item": "https://izumo-kampo.clinic/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "症状・疾患名から探す",
+                "item": "https://izumo-kampo.clinic/symptoms"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "アトピー性皮膚炎の漢方治療",
+                "item": "https://izumo-kampo.clinic/symptoms/atopic-dermatitis"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://izumo-kampo.clinic/#website",
+            "url": "https://izumo-kampo.clinic/",
+            "name": "出雲漢方クリニック",
+            "inLanguage": "ja",
+            "publisher": {
+              "@id": "https://izumo-kampo.clinic/#organization"
+            }
+          },
+          {
+            "@type": ["MedicalClinic", "Organization"],
+            "@id": "https://izumo-kampo.clinic/#organization",
+            "name": "出雲漢方クリニック",
+            "url": "https://izumo-kampo.clinic/",
+            "logo": "https://izumo-kampo.clinic/wp-content/uploads/2022/04/S__63782986.png",
+            "image": "https://izumo-kampo.clinic/wp-content/uploads/2022/06/ba291ea5c7a4e73223d8e6936a806b74.jpg",
+            "description": "島根県出雲市の漢方クリニック。保険診療で、初診からオンライン診療に対応し、全国の患者さんを診療しています。",
+            "address": {
+              "@type": "PostalAddress",
+              "postalCode": "693-0001",
+              "streetAddress": "今市町736-11",
+              "addressLocality": "出雲市",
+              "addressRegion": "島根県",
+              "addressCountry": "JP"
+            },
+            "areaServed": {
+              "@type": "Country",
+              "name": "日本"
+            },
+            "knowsAbout": ["漢方治療", "漢方薬", "オンライン診療", "東洋医学", "漢方内科", "呼吸器内科", "呼吸器外科", "アレルギー科"],
+            "founder": {
+              "@id": "https://izumo-kampo.clinic/doctor#miyamoto"
+            },
+            "employee": {
+              "@id": "https://izumo-kampo.clinic/doctor#miyamoto"
+            },
+            "isAcceptingNewPatients": true,
+            "openingHoursSpecification": [
+              {
+                "@type": "OpeningHoursSpecification",
+                "name": "対面診療（午前）",
+                "dayOfWeek": ["https://schema.org/Tuesday", "https://schema.org/Wednesday", "https://schema.org/Thursday", "https://schema.org/Friday"],
+                "opens": "09:00",
+                "closes": "12:00"
+              },
+              {
+                "@type": "OpeningHoursSpecification",
+                "name": "対面診療（午後）",
+                "dayOfWeek": ["https://schema.org/Monday", "https://schema.org/Tuesday", "https://schema.org/Wednesday", "https://schema.org/Thursday"],
+                "opens": "14:00",
+                "closes": "17:00"
+              }
+            ],
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "contactType": "診療予約・相談",
+              "url": "https://izumo-kampo.clinic/reserve",
+              "availableLanguage": ["ja", "en"]
+            }
+          },
+          {
+            "@type": "Person",
+            "@id": "https://izumo-kampo.clinic/doctor#miyamoto",
+            "name": "宮本 信宏",
+            "alternateName": "みやもと のぶひろ",
+            "jobTitle": ["出雲漢方クリニック 院長", "島根大学医学部 漢方医学 臨床教授"],
+            "url": "https://izumo-kampo.clinic/doctor",
+            "image": "https://izumo-kampo.clinic/wp-content/uploads/2022/06/fffb166affaac3a2ac359a84542b712a.jpg",
+            "sameAs": ["https://twitter.com/wjHhI0T0zPl0TnO"],
+            "worksFor": {
+              "@id": "https://izumo-kampo.clinic/#organization"
+            },
+            "alumniOf": {
+              "@type": "CollegeOrUniversity",
+              "name": "高知医科大学"
+            },
+            "hasCredential": [
+              {
+                "@type": "EducationalOccupationalCredential",
+                "credentialCategory": "国家資格",
+                "name": "医師免許"
+              },
+              {
+                "@type": "EducationalOccupationalCredential",
+                "credentialCategory": "専門医",
+                "name": "日本外科学会 認定外科専門医"
+              },
+              {
+                "@type": "EducationalOccupationalCredential",
+                "credentialCategory": "認定医",
+                "name": "日本胸部外科学会 胸部外科認定医"
+              }
+            ],
+            "memberOf": [
+              {
+                "@type": "Organization",
+                "name": "日本東洋医学会"
+              },
+              {
+                "@type": "Organization",
+                "name": "日本外科学会"
+              },
+              {
+                "@type": "Organization",
+                "name": "日本胸部外科学会"
+              },
+              {
+                "@type": "Organization",
+                "name": "日本外科感染症学会"
+              },
+              {
+                "@type": "Organization",
+                "name": "日本肺癌学会"
+              },
+              {
+                "@type": "Organization",
+                "name": "日本がんサポーティブケア学会"
+              },
+              {
+                "@type": "Organization",
+                "name": "日本呼吸器学会"
+              },
+              {
+                "@type": "Organization",
+                "name": "日本呼吸器外科学会"
+              }
+            ],
+            "award": ["2016年 日本外科感染症学会 最優秀論文賞（炭山賞）", "2018年 日本東洋医学会 中四国支部総会 奨励賞", "2022年 日本東洋医学会 中四国支部総会 学会賞"],
+            "knowsAbout": ["漢方治療", "漢方医学", "東洋医学", "オンライン診療", "胸部外科", "呼吸器外科"]
+          },
+          {
+            "@type": "Service",
+            "@id": "https://izumo-kampo.clinic/online#service",
+            "name": "オンライン診療",
+            "url": "https://izumo-kampo.clinic/online",
+            "description": "予約制のオンライン診療です。8:30〜18:00の予約可能な枠で受診いただけます。通常の休診日や上記時間外でも診療できる場合があります。予約システムで空き枠をご確認ください。",
+            "provider": {
+              "@id": "https://izumo-kampo.clinic/#organization"
+            },
+            "areaServed": {
+              "@type": "Country",
+              "name": "日本"
+            },
+            "hoursAvailable": {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": ["https://schema.org/Monday", "https://schema.org/Tuesday", "https://schema.org/Wednesday", "https://schema.org/Thursday", "https://schema.org/Friday", "https://schema.org/Saturday", "https://schema.org/Sunday"],
+              "opens": "08:30",
+              "closes": "18:00"
+            },
+            "availableChannel": {
+              "@type": "ServiceChannel",
+              "serviceUrl": "https://izumo-kampo.clinic/online",
+              "availableLanguage": ["ja", "en"]
+            }
+          }
+        ]
+      }
+    </script>
+  </Fragment>
+  <div id="main">
+    <div id="breadcrumbs">
+      <a href="/">ホーム</a> &gt; <a href="/symptoms">症状・疾患名から探す</a> &gt; アトピー性皮膚炎
+    </div>
+
+    <article>
+      <section class="pageSec">
+        <h2>アトピー性皮膚炎の漢方治療</h2>
+        <div class="subpagecontents">
+          <!-- 導入 -->
+          <p>皮膚科で治療を受けていても症状を繰り返す。漢方薬を試したものの、十分な改善が得られなかった。</p>
+          <p>出雲漢方クリニックでは、アトピー性皮膚炎を皮膚だけの問題と考えず、<strong>胃腸・免疫・自律神経・睡眠</strong>という視点から身体全体を診て漢方治療を行っています。</p>
+
+          <nav class="block_index" aria-label="目次">
+            <strong>目次</strong>
+            <ul>
+              <li><a href="#anchor-symptoms">このような症状でお悩みではありませんか？</a></li>
+              <li><a href="#anchor-about">皮膚だけではなく、胃腸・免疫・睡眠から考える</a></li>
+              <li><a href="#anchor-spleen">まずは脾から、免疫を考える</a></li>
+              <li><a href="#anchor-sleep">慢性炎症と睡眠・リカバリー</a></li>
+              <li><a href="#anchor-hybrid">西洋医学と漢方医学を組み合わせる</a></li>
+              <li><a href="#anchor-message">医師からのメッセージ</a></li>
+              <li><a href="#anchor-reservation">診療予約について</a></li>
+            </ul>
+          </nav>
+
+          <!-- 症状チェック -->
+
+          <h3 id="anchor-symptoms">このような症状でお悩みではありませんか？</h3>
+          <ul class="check-list">
+            <li>皮膚科で治療を受けていても症状を繰り返す</li>
+            <li>夜間のかゆみで十分に眠れない</li>
+            <li>疲労やストレスで症状が悪化する</li>
+            <li>食欲不振や胃もたれがある</li>
+            <li>便秘や下痢を繰り返す</li>
+            <li>漢方薬を試したが十分な改善が得られなかった</li>
+          </ul>
+
+          <!-- 皮膚だけではなく、胃腸・免疫・睡眠から考える -->
+
+          <h3 id="anchor-about">皮膚だけではなく、胃腸・免疫・睡眠から考える</h3>
+          <p>アトピー性皮膚炎は、皮膚のバリア機能の異常や免疫反応などが関係する慢性的な炎症性疾患です。</p>
+          <p>皮膚科で治療を受けていても症状を繰り返す方や、漢方薬を試したものの十分な改善が得られなかった方が、当院にも相談に来られます。</p>
+          <p>私は、アトピー性皮膚炎の漢方治療では、皮膚の状態を診ることはもちろんですが、<strong>胃腸、免疫、自律神経、睡眠</strong>という視点を大切にしています。</p>
+
+          <!-- まずは脾から、免疫を考える -->
+
+          <h3 id="anchor-spleen">まずは脾から、免疫を考える</h3>
+          <p>漢方医学では、胃腸の働きを<strong>「脾胃（ひい）」</strong>という考え方で捉えています。</p>
+          <p>皮膚は日々新しく作られ、そのためには十分な栄養が必要です。</p>
+          <p>胃腸は身体に必要な栄養を吸収する場所であると同時に、現代医学においても免疫機能に深く関わる臓器です。</p>
+          <p>私はアトピー性皮膚炎の患者さんに対しても、食欲、胃もたれ、便秘、下痢、舌の状態などを確認します。</p>
+          <p>皮膚の炎症に対する漢方薬だけでなく、<strong>胃腸の働きを支える漢方薬が必要な場合もあります</strong>。</p>
+          <p>身体全体を診ながら、治療を組み立てていくことが重要です。</p>
+
+          <!-- 慢性炎症と睡眠・リカバリー -->
+
+          <h3 id="anchor-sleep">慢性炎症と睡眠・リカバリー</h3>
+          <p>アトピー性皮膚炎では、夜間のかゆみによって十分な睡眠が取れなくなることがあります。</p>
+          <p>睡眠が不足すると疲労やストレスが蓄積し、症状との悪循環が生まれることがあります。</p>
+          <p>睡眠は、身体が日中の活動から休息へ移行し、組織の修復や免疫機能の調節を行うための重要な時間です。</p>
+          <p>私はこの身体の回復、つまり<strong>リカバリーを支えることも治療の一部</strong>だと考えています。</p>
+          <p>漢方薬を処方するだけではなく、十分な睡眠時間の確保、バランスの良い食事、適度な運動などの生活習慣についても指導を行います。</p>
+          <p>必要のない極端な食事制限は勧めていません。</p>
+
+          <!-- 西洋医学と漢方医学を組み合わせる -->
+
+          <h3 id="anchor-hybrid">西洋医学と漢方医学を組み合わせる</h3>
+          <p>保湿剤、ステロイド外用薬、その他の抗炎症薬など、<strong>皮膚科による標準治療は大切です</strong>。</p>
+          <p>皮膚の炎症を適切に管理しながら、漢方薬で胃腸や身体全体の状態にもアプローチする。</p>
+          <p>西洋医学と漢方医学は、どちらか一方を選ぶものではありません。</p>
+          <p>お互いの得意とする分野を生かしながら、患者さんの治療に相互的に関わっていくものだと考えています。</p>
+
+          <!-- 医師からのメッセージ -->
+
+          <h3 id="anchor-message">医師からのメッセージ</h3>
+          <p>
+            <img decoding="async" class="wp-image-1307 alignnone doctor-message-photo" src="/wp-content/uploads/2022/06/fffb166affaac3a2ac359a84542b712a.jpg" alt="院長 宮本 信宏" width="200" height="217" srcset="
+                          /wp-content/uploads/2022/06/fffb166affaac3a2ac359a84542b712a.jpg         854w,
+                          /wp-content/uploads/2022/06/fffb166affaac3a2ac359a84542b712a-277x300.jpg 277w,
+                          /wp-content/uploads/2022/06/fffb166affaac3a2ac359a84542b712a-221x240.jpg 221w,
+                          /wp-content/uploads/2022/06/fffb166affaac3a2ac359a84542b712a-768x833.jpg 768w
+                        " sizes="(max-width: 200px) 100vw, 200px" data-eio="j" />
+          </p>
+          <p><strong>西洋医学と漢方医学が相互に働く医療を</strong></p>
+          <p>私は大学病院を中心に25年間、胸部外科医として心臓や肺の診療に携わってきました。現在は出雲漢方クリニックで、年間約10,000件の漢方処方を行っています。</p>
+          <p>漢方医学は、西洋医学を単に補完するためのものではありません。それぞれの医学が得意とする分野を生かし、相互に働くことで、患者さんにより良い医療を提供できると考えています。</p>
+          <p>免疫、慢性炎症、自律神経、胃腸機能、水分代謝。</p>
+          <p>これらは決して独立したものではなく、互いに深く関係しています。</p>
+          <p>当院では、身体全体の状態を評価し、一人ひとりの体質に合わせた漢方治療を行います。</p>
+          <p>さらに、運動、食事、睡眠、呼吸法、ヨガ、鍼灸なども必要に応じて取り入れ、薬だけに頼らない医療を目指しています。</p>
+          <p>これまで漢方薬を試しても十分な効果が得られなかった方も、ぜひ一度ご相談ください。</p>
+
+          <!-- 診療予約 -->
+
+          <h3 id="anchor-reservation">診療予約について</h3>
+          <p>
+            出雲漢方クリニックでは、<strong>保険診療</strong>を中心とした漢方治療を行っており、<strong>初診から全国を対象としたオンライン診療</strong>に対応しています。
+          </p>
+          <p>これまで漢方薬を試しても十分な効果を感じられなかった方や、薬だけではなく生活習慣も含めた治療について相談したい方もご相談ください。</p>
+          <p>
+            遠くにお住まいで来院が難しい方や、お忙しい方は「<strong>オンライン漢方外来</strong>」を、デジタル機器を使うのが苦手な方やご近所にお住まいの方は「<strong>漢方内科外来</strong>」からご予約ください。
+          </p>
+          <p>診察料は薬代、送料など合わせまして、一回で<strong>おおよそ3,000〜5,000円</strong>になっています。</p>
+          <div class="visit-grid">
+            <div class="visit-card">
+              <h4>対面診療</h4>
+              <p>対面診療は完全予約制になっております。クリニックに出向いていただき、医師が直接診療する形の診療となっております。</p>
+              <p>近所の方で医師と直接お話ししたい方、いつも通りの慣れている診療をご希望の方は対面診療をご利用ください。</p>
+              <p class="visit-cta">
+                <a class="big-button" href="/reserve" rel="noopener noreferrer">対面診療の予約について知る</a>
+              </p>
+            </div>
+            <div class="visit-card">
+              <h4>オンライン診療</h4>
+              <p>出雲漢方クリニックのオンライン診療は、完全予約制で待ち時間は最大10分程度、いつものご自宅で受診いただけます。</p>
+              <p>
+                アトピー性皮膚炎でお困りの方、お忙しくて通院が難しい方は、当院の<strong>オンライン診療</strong>までご相談ください。
+              </p>
+              <p>
+                夜間、土日の相談も受け付けていますので、ご希望の方は
+                <a href="https://lin.ee/aYfwiH0" target="_blank" rel="noopener noreferrer">LINE公式アカウント</a>までご相談ください。
+              </p>
+              <p class="visit-cta">
+                <a class="big-button" href="/online" rel="noopener noreferrer">オンライン診療について詳しく知る</a>
+              </p>
+            </div>
+          </div>
+
+          <!-- 回遊導線 -->
+
+          <h3>出雲漢方クリニックで対応可能な疾患・症状</h3>
+          <p>出雲漢方クリニックでは、他にも以下のようなお悩みに対応しています。</p>
+          <p>気になる方は以下のリストから、ページをご覧ください。</p>
+          <SymptomList />
+        </div>
+      </section>
+    </article>
+    <!-- / #main -->
+  </div>
+</PageLayout>
